@@ -1,4 +1,4 @@
-# She Has Interrogated the Dog
+# A Tiny Black Veil
 
 [![make.fun bounty](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf)
 [![rank](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf/iqbalrebel27/washing-sock-1223/rank.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf)
@@ -6,8 +6,9 @@
 
 Entry for the make.fun bounty **"The Funniest One-Line Excuse Your Washing
 Machine Gave for Eating One Sock"**: exactly one first-person line, under
-160 characters, from a machine with a specific sock in its filter and a
-small detective closing in, one suspect at a time.
+160 characters, from a machine that swallowed Grandma Rosa's church sock
+during the 90-degree towel boil — so she knitted its twin a tiny black
+veil and wears both to bingo.
 
 ## How it works
 

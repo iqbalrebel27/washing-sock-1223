@@ -1,14 +1,16 @@
 #!/usr/bin/env python3
-"""She Has Interrogated the Dog — one-line washing machine excuse.
+"""A Tiny Black Veil — one-line washing machine excuse.
 
 Writes exactly one first-person line (<=160 chars) to entry.txt.
-Standard library only.
+Standard library only. The machine confesses to swallowing Grandma
+Rosa's church sock in the towel boil; its twin now mourns at bingo.
 """
 import os
 
 LINE = (
-    "I hid Mia's tiny pink sock in my filter; she has interrogated the "
-    "laundry basket, the dog, and you, and I am next on her list."
+    "I swallowed Grandma Rosa's church sock during the 90-degree towel "
+    "boil; she has knitted its twin a tiny black veil and wears both "
+    "to bingo."
 )
 
 
